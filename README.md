@@ -39,5 +39,18 @@ To connect to the virtual machine, open Remote Desktop and open the application.
 
 <img width="397"  alt="Screenshot 2026-08-04 174407" src="https://github.com/user-attachments/assets/b3c6a169-9142-41b6-9858-d3030d0082ae" />
 
-Once you connected and inside the Vm, download the osTicket-Installation-Files.zip and unzip it on to your desktop
+Once you connected and inside the Vm, we want to go to our control panel. From the control panel let's open up programs. Select, turn Windows features on and off
+
+<img width="600"  alt="45" src="https://github.com/user-attachments/assets/abefea23-a4e2-4ab9-b148-6e44c014d573" />
+
+<img width="600" alt="67" src="https://github.com/user-attachments/assets/05efa235-f1ef-4e8a-8a1a-13fe6eb73d45" />
+
+
+Install & Enable IIS (Internet Information Services) on the computer, including application features and IIS 
+
+<img width="394" height="402" alt="kkk" src="https://github.com/user-attachments/assets/c424bfca-3bdc-414c-a4f7-1872702892ad" />
+
+Now that the IIS is enabled, from 
+
+
 
