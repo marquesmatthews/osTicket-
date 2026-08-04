@@ -1,1 +1,43 @@
-# osTicket-
+<p align="center">
+<img src="https://i.imgur.com/Clzj7Xs.png" alt="osTicket logo"/>
+</p>
+
+<h1>osTicket - Prerequisites and Installation</h1>
+This tutorial outlines the prerequisites and installation of the open-source help desk ticketing system osTicket.<br />
+
+
+- Microsoft Azure (Virtual Machines/Compute)
+- Remote Desktop
+- Internet Information Services (IIS)
+
+<h2>Operating Systems Used </h2>
+
+- Windows 10</b> (21H2)
+
+<h2>List of Prerequisites</h2>
+
+- Microsoft Azure
+- Virtual Machine
+- osTicket Files
+
+  
+<h2>Installation Steps</h2>
+
+<p>
+Create a Windows Machine by searching for Virtual Machine and as you create the virtual Machine ,Create the resource Group. Click to Create New to name the Resource Group 'osTicket' and build the virtual Machine like this.
+<img width="600"  alt="Screenshot 2026-08-04 165354" src="https://github.com/user-attachments/assets/ee6f77dc-7916-440e-8fb2-6dca79e42c1d" />
+<img width="600" alt="Screenshot 2026-08-04 171510" src="https://github.com/user-attachments/assets/812b32f6-b4a9-4aa3-9263-031ebd23f9ef" />
+<img width="600" alt="Screenshot 2026-08-04 171747" src="https://github.com/user-attachments/assets/c077ff80-02a3-4d5f-b652-1ef6d8b7df8c" />
+
+Be sure to check the to the box at the bottom 'I confirm I have an eligible Windows 10/11 license with multi-tenant hosting rights' or it wont let you make the VM
+
+Now we need to connect to our VM with Remote Desktop using the VM's public IP address.
+
+<img width="600" alt="Screenshot 2026-08-04 173817" src="https://github.com/user-attachments/assets/c0a1f9b6-b1ae-4fbc-bc0b-ecddff5171cf" />
+
+To connect to the virtual machine, open Remote Desktop and open the application. Copy the virtual machine public IP address, paste it into the computer field, then click Connect to establish the remote session.
+
+<img width="397"  alt="Screenshot 2026-08-04 174407" src="https://github.com/user-attachments/assets/b3c6a169-9142-41b6-9858-d3030d0082ae" />
+
+Once you connected and inside the Vm, download the osTicket-Installation-Files.zip and unzip it on to your desktop
+
