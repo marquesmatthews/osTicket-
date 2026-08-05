@@ -91,7 +91,8 @@ Register PHP from within IIS (PHP Manager)
 
 <img width="539" alt="NOW" src="https://github.com/user-attachments/assets/96e61eab-a0fb-471f-9b16-5cddf56b7222" />
 
-<img width="600" alt="AAA" src="https://github.com/user-attachments/assets/12075a86-6889-47fa-997a-d78e0f970921" />
+<img width="600" alt="===8" src="https://github.com/user-attachments/assets/16bb90d9-2cb4-4463-b6ed-7072322d0aa7" />
+
 
 
 <h4h>Reload IIS (Open IIS, Stop and Start the server)
@@ -135,83 +136,6 @@ Enable: php_intl.dll
 Enable: php_opcache.dll
 
 <img width="600" alt="ennn" src="https://github.com/user-attachments/assets/1a8cae6d-5fc5-48d5-bb30-74af2d00526c" />
-
-<img width="600" alt="ennn" src="https://github.com/user-attachments/assets/1a8cae6d-5fc5-48d5-bb30-74af2d00526c" />
-
-
-<h2>Step 12- Rename ost-config.php <h2></h2>
-In this step,a file on the harddrive that osTicket uses to make configurations will be renamed
-
-<img width="597" height="489" alt="23333333" src="https://github.com/user-attachments/assets/12860e31-78f5-4c55-85bc-b0c2c47bc323" />
-
-Retuen to C:/inetpub\wwww.root folder open osTicket folder.
-<img width="956" height="562" alt="413" src="https://github.com/user-attachments/assets/05f7d32e-269c-4ca9-8820-10ff05516467" />
-
-Inside the osTicket folder, I opened the include folder and found the ost-sampleconfig.php file. This file is required for the next part of the osTicket setup 
-
-Rename the file from "ost-config.php
-<h2>Step 13 - Assign permissions </h2>
-
-<img width="794" height="681" alt="rrrrrr" src="https://github.com/user-attachments/assets/af9db4f4-4012-42f9-af62-b6b7d25ebaed" />
-
-After renaming the file, I right-clicked ost-config.php and selected Properties. From there, I opened the Security tab and clicked Advanced to modify the file permissions needed for the osTicket installation. 
-
-<img width="881" height="608" alt="dosss" src="https://github.com/user-attachments/assets/3070edf6-a303-4a48-bf50-d41a3b0f9fe7" />
-
-In the Advanced Security Settings window, I clicked Disable inheritance, then selected Remove all inherited permissions from this object. This removed the existing permissions so I could configure the file with the permissions required for the osTicket installation. 
-
-<img width="682" height="424" alt="everyon" src="https://github.com/user-attachments/assets/f2a2f03d-ffe4-402a-897f-25ff7564a1bd" />
-
-After the existing permissions have been removed, click Add. In the Permission Entry for ost-config.php window, click Select a principal. This is where you'll choose the account that IIS uses to run PHP so osTicket has permission to access the configuration file. Then in the Select User or Group box type "Eveyone" check names then click ok
-
-<img width="779" height="556" alt="uuu" src="https://github.com/user-attachments/assets/d401458f-e62e-4503-8991-0e783d240baa" />
-
-Everyone now has full controll
- 
-
-
-
-<h2>Step 14 -Set up osTicket in web browser </h2>
-
-<img width="770" height="666" alt="314" src="https://github.com/user-attachments/assets/dbbfbc4c-7584-4660-b292-1bce73e41021" />
-
-Go back to osTicket on the boswer and select continue
-
-<img width="581" height="644" alt="zzzzzz" src="https://github.com/user-attachments/assets/c8f312f8-dddd-4cbb-b51b-d7dafa57c5f5" />
-
-The osTicket installation form is now ready to be completed. Enter your Help Desk Name, default email address, and create the administrator account that will be used to manage the help desk
-
-<h2>Step 15 -  Install HeidiSQL </h2>
-<img width="617" height="508" alt="hes" src="https://github.com/user-attachments/assets/793bcd67-ae81-495b-9167-9d97810926b9" />
-
-The next step is to install HeidiSQL. This tool is used to connect to MySQL, create the osTicket database, and configure the database user and password before entering the database information into the osTicket installer. 
-
-<img width="679" height="471" alt="tttt" src="https://github.com/user-attachments/assets/2b02e4e3-6497-4141-b5ad-b647a4a805e7" />
-<img width="591" height="464" alt="set" src="https://github.com/user-attachments/assets/27e3eb8b-4127-449a-9e8d-b6e5eba64c99" />
-
-Make sure Launch HeidSQL is checked.After installing HeidSQL, click "New" and enter in the username and password "root"
-
-
-<img width="746" height="609" alt="data" src="https://github.com/user-attachments/assets/437f0233-b786-44ce-95ad-81a0c955f5b2" />
-
-Once I connected to the database, I right-clicked Unnamed, selected Create new, and clicked Database. I then created a new database that would be used during the osTicket installation. 
-
- <img width="330" height="290" alt="---" src="https://github.com/user-attachments/assets/208c5090-2b3c-4c5a-917e-13b924822958" />
-
- Name the database
-
-<h2>Step 16 - Complete Installation </h2>
-
- <img width="413" height="342" alt="3456789" src="https://github.com/user-attachments/assets/991cde4e-2d55-44ab-80a1-a11c20cfb16b" />
-
- After creating the database, I returned to the osTicket installer and entered the database name, username, and password that I had configured in HeidiSQL. Once I verified the information was correct, I clicked "Install Now" to begin the osTicket installation. 
-
- <img width="859" height="620" alt="ttic" src="https://github.com/user-attachments/assets/21b88356-f3d4-42dd-a0f7-6457ce620c82" />
-
-<img width="418" height="336" alt="rrrr23" src="https://github.com/user-attachments/assets/0de583d2-1b65-4411-95a7-d6a001e12dd4" />
-
-osTicket has succesfully been installed
-
 
 
 
