@@ -45,12 +45,45 @@ Once you connected and inside the Vm, we want to go to our control panel. From t
 
 <img width="600" alt="67" src="https://github.com/user-attachments/assets/05efa235-f1ef-4e8a-8a1a-13fe6eb73d45" />
 
+Install & Enable IIS (Internet Information Services) in Windows with CGI and common HTTP Features
 
-Install & Enable IIS (Internet Information Services) on the computer, including application features and IIS 
+<img width="394" alt="ques" src="https://github.com/user-attachments/assets/63d6902d-7208-4b92-851b-fc58e8ce957f" />
 
-<img width="394" height="402" alt="kkk" src="https://github.com/user-attachments/assets/c424bfca-3bdc-414c-a4f7-1872702892ad" />
+<img width="401" height="364" alt="quem" src="https://github.com/user-attachments/assets/16ec623a-903e-4b5a-95fa-d0ee88c72f61" />
 
-Now that the IIS is enabled, from 
+Now that IIS is enabled, from the installation Files, download and install PHP Manager for IIS. Go through the install wizard and complete the install.
+
+<img width="486"  alt="Annotation 2026-07-23 015906" src="https://github.com/user-attachments/assets/6779e8f8-9902-4474-a6cf-c3de27380f09" />
+
+Next from the installation Files, download and install the Rewrite Module.
+
+<img width="496" alt="ppppp" src="https://github.com/user-attachments/assets/bd8d7688-ef9a-43c5-8b70-073a05a55101" />
+
+Once we have downloaded and extracted the zip file into the PHP folder on the C drive, download and install the VC_redist.x86.exe from the installation files. Go through the setup wizard to finish setting up and installing the VC_redist.x86.exe. 
+
+<img width="490"  alt="000" src="https://github.com/user-attachments/assets/d6074a8d-794e-4228-8c7f-619ba594cc01" />
+
+
+
+Download and install MySQL 5.5.62
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
 
 
 
